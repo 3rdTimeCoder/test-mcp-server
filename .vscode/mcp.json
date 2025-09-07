@@ -1,0 +1,17 @@
+{
+	"servers": {
+		"test-mcp-server": {
+			"type": "stdio",
+			"command": "node",
+			"args": ["dist/server.js"],
+			"cwd": "${workspaceFolder}",
+			"dev": {
+				"debug": {
+					"type": "node"
+				},
+				"watch": "dist/**/*.ts"
+			}
+		}
+	},
+	"inputs": []
+}

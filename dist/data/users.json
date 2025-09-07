@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "address": "123 Maple Street, Springfield, IL",
+        "phone": "555-123-4567"
+    },
+    {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob.smith@example.com",
+        "address": "456 Oak Avenue, Lincoln, NE",
+        "phone": "555-234-5678"
+    },
+    {
+        "id": 3,
+        "name": "Charlie Davis",
+        "email": "charlie.davis@example.com",
+        "address": "789 Pine Road, Austin, TX",
+        "phone": "555-345-6789"
+    },
+    {
+        "id": 4,
+        "name": "Diana Moore",
+        "email": "diana.moore@example.com",
+        "address": "321 Birch Blvd, Seattle, WA",
+        "phone": "555-456-7890"
+    },
+    {
+        "id": 5,
+        "name": "Ethan Taylor",
+        "email": "ethan.taylor@example.com",
+        "address": "654 Cedar Lane, Denver, CO",
+        "phone": "555-567-8901"
+    },
+    {
+        "id": 6,
+        "name": "Fiona Brown",
+        "email": "fiona.brown@example.com",
+        "address": "987 Spruce Street, Miami, FL",
+        "phone": "555-678-9012"
+    },
+    {
+        "id": 7,
+        "name": "George Wilson",
+        "email": "george.wilson@example.com",
+        "address": "135 Elm Drive, Boston, MA",
+        "phone": "555-789-0123"
+    },
+    {
+        "id": 8,
+        "name": "Hannah Clark",
+        "email": "hannah.clark@example.com",
+        "address": "246 Willow Way, Portland, OR",
+        "phone": "555-890-1234"
+    },
+    {
+        "id": 9,
+        "name": "Ian Thompson",
+        "email": "ian.thompson@example.com",
+        "address": "357 Chestnut Court, Phoenix, AZ",
+        "phone": "555-901-2345"
+    },
+    {
+        "id": 10,
+        "name": "Julia Martinez",
+        "email": "julia.martinez@example.com",
+        "address": "468 Poplar Circle, Chicago, IL",
+        "phone": "555-012-3456"
+    },
+    {
+        "id": 11,
+        "name": "johnny bravo",
+        "email": "johhnybravo@ulala.com",
+        "address": "123 Add Street, Math Lane",
+        "phone": "0986541812"
+    },
+    {
+        "id": 12,
+        "name": "John Doe",
+        "email": "user@example.com",
+        "address": "123 Main St, Anytown, USA",
+        "phone": "123-456-7890"
+    },
+    {
+        "id": 13,
+        "name": "James Lebron",
+        "email": "jlb@email.com",
+        "address": "12345 Lane Street",
+        "phone": "0987652435"
+    }
+]
